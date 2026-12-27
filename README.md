@@ -89,12 +89,7 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub statistics" />
   <img height="165" src="https://streak-stats.demolab.com?user=Muhammad-Sharjeel-Asif&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Sharjeel-Asif&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages" />
 </p>
 
 ## 📈 Contribution Activity
@@ -112,25 +107,20 @@ I'm interested in connecting with developers, collaborating on practical project
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-sharjeel-asif/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://muhammad-sharjeel-asif.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-134E4A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" />
-  </a>
-
+  </a>  
   <a href="mailto:m.sharjeelasif1435@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Muhammad-Sharjeel-Asif">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   </a>
+
+  🌐 [Portfolio](https://muhammad-sharjeel-asif.vercel.app/)
+
 </p>
 
 ---
 
 <p align="center">
   <i>"Great software is built by solving real problems, one step at a time."</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Muhammad-Sharjeel-Asif&amp;style=flat-square&amp;color=134e4a" alt="Profile views" />
 </p>
